@@ -3,7 +3,7 @@
 Code accompanying the manuscript:
 
 > **On-premises machine translation of Japanese medical lecture slides into English: a blinded comparison with cloud-based services and human translation**
-> Feng Han, et al.
+> Feng Han, Atsushi Yoshida, Natsuki Sato, Emir Turkes, Hiroki Endo, Kohsuke Kudo
 
 This is the code repository for that study: the local pipeline (version 0.2.1) that translates
 a Japanese PowerPoint deck into an editable English deck on a single workstation, without
@@ -53,9 +53,6 @@ and `pipeline_log.json` (stage timings and counts).
 `--glossary` takes a UTF-8 CSV with the columns `term_ja` and `gold_en`, and optionally
 `keep` (when present, only rows with `keep=1` are used). Only the glossary terms that occur
 in the deck being translated are supplied to the model.
-
-Prompt templates are not included in this repository; the code uses its built-in default
-translation prompt.
 
 ---
 
